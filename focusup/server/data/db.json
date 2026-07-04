@@ -1,0 +1,212 @@
+{
+  "user": {
+    "name": "יחיא",
+    "grade": "י״ב",
+    "studentType": "high-school",
+    "onboarded": true,
+    "dailyGoalMinutes": 120,
+    "studyTimeToday": 25,
+    "streak": 5,
+    "level": 7,
+    "points": 1290,
+    "focusScore": 84
+  },
+  "exams": [
+    {
+      "id": "exam-1",
+      "subject": "מתמטיקה",
+      "date": "2026-07-06",
+      "daysLeft": 2,
+      "icon": "calculator",
+      "color": "#6366f1"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "task-1",
+      "title": "חזרה על פונקציות ריבועיות",
+      "subject": "מתמטיקה",
+      "duration": 25,
+      "completed": true,
+      "priority": "high",
+      "dueDate": "2026-07-05"
+    },
+    {
+      "id": "task-2",
+      "title": "תרגול משוואות ממעלה שנייה",
+      "subject": "מתמטיקה",
+      "duration": 25,
+      "completed": false,
+      "priority": "high",
+      "dueDate": "2026-07-05"
+    },
+    {
+      "id": "task-3",
+      "title": "גיאומטריה אנליטית — ישרים ומעגלים",
+      "subject": "מתמטיקה",
+      "duration": 30,
+      "completed": false,
+      "priority": "medium",
+      "dueDate": "2026-07-06"
+    },
+    {
+      "id": "task-4",
+      "title": "סיכום נוסחאות למבחן",
+      "subject": "מתמטיקה",
+      "duration": 20,
+      "completed": false,
+      "priority": "medium",
+      "dueDate": "2026-07-06"
+    },
+    {
+      "id": "task-5",
+      "title": "מבחן לדוגמה — 10 שאלות",
+      "subject": "מתמטיקה",
+      "duration": 45,
+      "completed": false,
+      "priority": "high",
+      "dueDate": "2026-07-06"
+    }
+  ],
+  "weeklyProgress": [
+    {
+      "day": "א׳",
+      "minutes": 45,
+      "goal": 90
+    },
+    {
+      "day": "ב׳",
+      "minutes": 90,
+      "goal": 90
+    },
+    {
+      "day": "ג׳",
+      "minutes": 60,
+      "goal": 90
+    },
+    {
+      "day": "ד׳",
+      "minutes": 120,
+      "goal": 90
+    },
+    {
+      "day": "ה׳",
+      "minutes": 75,
+      "goal": 90
+    },
+    {
+      "day": "ו׳",
+      "minutes": 25,
+      "goal": 60
+    },
+    {
+      "day": "ש׳",
+      "minutes": 0,
+      "goal": 60
+    }
+  ],
+  "subjectDistribution": [
+    {
+      "subject": "מתמטיקה",
+      "percent": 66,
+      "color": "#6366f1"
+    },
+    {
+      "subject": "אנגלית",
+      "percent": 20,
+      "color": "#22d3ee"
+    },
+    {
+      "subject": "פיזיקה",
+      "percent": 15,
+      "color": "#a78bfa"
+    }
+  ],
+  "weakSubjects": [
+    "גיאומטריה אנליטית",
+    "משוואות ממעלה שנייה"
+  ],
+  "aiFeedback": "יחיא, סיימת סשן מצוין! ההמלצה שלנו: המשך ל\"תרגול משוואות ממעלה שנייה\". עוד 4 משימות עד שאתה מוכן למבחן.",
+  "badges": [
+    {
+      "id": "b1",
+      "name": "מתמיד",
+      "icon": "flame",
+      "earned": true,
+      "description": "5 ימים ברצף"
+    },
+    {
+      "id": "b2",
+      "name": "פוקוס מאסטר",
+      "icon": "target",
+      "earned": true,
+      "description": "10 סשנים מוצלחים"
+    },
+    {
+      "id": "b3",
+      "name": "לילה לבן",
+      "icon": "moon",
+      "earned": true,
+      "description": "למדת אחרי 22:00"
+    },
+    {
+      "id": "b4",
+      "name": "מתמטיקאי",
+      "icon": "calculator",
+      "earned": false,
+      "description": "5 שעות מתמטיקה"
+    },
+    {
+      "id": "b5",
+      "name": "שבוע מושלם",
+      "icon": "trophy",
+      "earned": false,
+      "description": "עמדת בכל היעדים"
+    },
+    {
+      "id": "b6",
+      "name": "מכונת למידה",
+      "icon": "zap",
+      "earned": false,
+      "description": "3 סשנים ביום"
+    }
+  ],
+  "dailyChallenges": [
+    {
+      "id": "c1",
+      "title": "השלם סשן פוקוס אחד",
+      "progress": 1,
+      "target": 1,
+      "points": 50
+    },
+    {
+      "id": "c2",
+      "title": "סמן 3 משימות כהושלמו",
+      "progress": 0,
+      "target": 3,
+      "points": 75
+    },
+    {
+      "id": "c3",
+      "title": "למד 60 דקות היום",
+      "progress": 25,
+      "target": 60,
+      "points": 100
+    }
+  ],
+  "sessions": [
+    {
+      "id": "session-1783189532208",
+      "taskId": "task-1",
+      "durationMinutes": 25,
+      "completedAt": "2026-07-04T18:25:32.208Z"
+    }
+  ],
+  "blockedApps": [
+    "Instagram",
+    "TikTok",
+    "WhatsApp",
+    "YouTube",
+    "Snapchat"
+  ]
+}
